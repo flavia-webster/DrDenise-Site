@@ -1,0 +1,7 @@
+# Versão de aprovação: bloqueia toda indexação.
+# Na publicação final, troque por:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://DOMINIO-A-CONFIRMAR/sitemap.xml
+User-agent: *
+Disallow: /

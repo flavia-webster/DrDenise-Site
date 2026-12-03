@@ -1,0 +1,115 @@
+/* Dra. Denise Pellegrini · base: fontes, tokens, reset e tipografia */
+
+@font-face { font-family: "Roboto Slab"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/roboto-slab-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto Slab"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/roboto-slab-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/roboto-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto"; font-style: italic; font-weight: 400; font-display: swap; src: url("../assets/fonts/roboto-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Roboto"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/roboto-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --marinho: #0C243C;  /* principal: nome, títulos, textos, fundos escuros */
+  --azul:    #1F5A99;  /* ação: botões, links, destaques */
+  --ceu:     #9CC6EE;  /* detalhe sobre marinho, nunca texto sobre branco */
+  --gelo:    #EEF3F8;  /* fundo de apoio */
+  --cinza:   #4A5866;  /* texto secundário */
+  --vermelho:#B3261E;  /* uso pontual, sinal de atenção; quase nunca no site */
+  --branco:  #FFFFFF;
+  --linha:   #D5DFEA;  /* bordas e divisórias */
+
+  --fonte-titulo: "Roboto Slab", Georgia, "Times New Roman", serif;
+  --fonte-texto: "Roboto", Arial, Helvetica, sans-serif;
+
+  --raio: 12px;
+  --largura: 1200px;
+  --margem: 16px;
+  --secao: 72px;
+  --topo-altura: 72px;
+  --sombra: 0 1px 2px rgba(12, 36, 60, .06), 0 8px 24px rgba(12, 36, 60, .06);
+}
+
+@media (min-width: 640px) { :root { --margem: 24px; } }
+@media (min-width: 960px) { :root { --margem: 32px; --secao: 112px; --topo-altura: 88px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--topo-altura) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+body {
+  margin: 0;
+  font-family: var(--fonte-texto);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--marinho);
+  background: var(--branco);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img, video, svg { display: block; max-width: 100%; }
+img, video { height: auto; }
+
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 700; color: inherit; margin: 0; text-wrap: balance; }
+h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.01em; }
+h2 { font-size: 24px; line-height: 1.2; }
+h3 { font-size: 19px; line-height: 1.3; }
+@media (min-width: 960px) {
+  h1 { font-size: 44px; line-height: 1.12; }
+  h2 { font-size: 30px; }
+  h3 { font-size: 22px; }
+}
+
+p { margin: 0; text-wrap: pretty; }
+p + p { margin-top: 1em; }
+ul, ol { margin: 0; padding: 0; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+a { color: var(--azul); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; border-radius: 4px; }
+.escuro :focus-visible { outline-color: var(--ceu); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* utilitários */
+.container { width: 100%; max-width: calc(var(--largura) + var(--margem) * 2); margin: 0 auto; padding: 0 var(--margem); }
+.texto { max-width: 66ch; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.pular {
+  position: absolute; left: 16px; top: -100px; z-index: 100;
+  background: var(--marinho); color: var(--branco); padding: 12px 20px; border-radius: var(--raio);
+  font-weight: 700; text-decoration: none;
+}
+.pular:focus { top: 12px; }
+
+.secao { padding: var(--secao) 0; }
+.secao--gelo { background: var(--gelo); }
+.secao--marinho { background: var(--marinho); color: var(--branco); }
+.secao--borda { border-top: 1px solid var(--linha); }
+
+/* fio de abertura: barra azul 48 x 5 acima e à esquerda do título */
+.fio::before {
+  content: ""; display: block; width: 48px; height: 5px; border-radius: 3px;
+  background: var(--azul); margin-bottom: 20px;
+}
+.escuro .fio::before, .fio--claro::before { background: var(--ceu); }
+
+.rotulo {
+  display: block; font-family: var(--fonte-texto); font-size: 14px; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--cinza); margin-bottom: 12px;
+}
+.secao--gelo .rotulo { color: var(--marinho); }
+.escuro .rotulo { color: var(--ceu); }
+
+.subtitulo { font-family: var(--fonte-titulo); font-weight: 400; font-size: 19px; line-height: 1.4; }
+@media (min-width: 960px) { .subtitulo { font-size: 22px; } }
+
+.legenda { font-size: 14px; line-height: 1.5; color: var(--cinza); }
+.secao--gelo .legenda { color: var(--marinho); }
+.escuro .legenda { color: var(--ceu); }

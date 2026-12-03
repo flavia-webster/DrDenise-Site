@@ -1,0 +1,13 @@
+{
+  "name": "Dra. Denise Pellegrini",
+  "short_name": "Dra. Denise",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "theme_color": "#0C243C",
+  "background_color": "#FFFFFF",
+  "display": "browser",
+  "start_url": "index.html"
+}
