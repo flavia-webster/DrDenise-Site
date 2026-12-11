@@ -313,3 +313,10 @@ figcaption { margin-top: 12px; }
 @media (min-width: 640px) and (max-width: 959px) {
   .grade--3 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+/* v2: formação (mestrado e doutorado) e locais */
+.formacao__sub { display: block; margin: 40px 0 16px; }
+.chamada__info li { align-items: flex-start; }
+.chamada__info li .icone { flex: none; margin-top: 3px; }
+.local .link-seta { margin-top: 8px; }
+.sem-quebra { white-space: nowrap; }
