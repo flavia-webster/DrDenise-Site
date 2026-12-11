@@ -1,6 +1,6 @@
-# Pendências do site v1 · Dra. Denise Pellegrini
+# Pendências do site v2 · Dra. Denise Pellegrini
 
-Versão de aprovação, 03/12/2026. Nada aqui vai ao ar sem resposta.
+Versão de aprovação v2, 11/12/2026. Nada aqui vai ao ar sem resposta.
 
 > Este arquivo é de uso interno. Ele vai no zip, então fica acessível no endereço do Render enquanto estiver lá. Apague-o (e o README.md) na publicação final. No site, cada dado que falta aparece com o marcador amarelo `.pendente`.
 
@@ -10,26 +10,19 @@ Cada item corresponde a um marcador `<span class="pendente">` no site.
 
 | # | Página | Onde | Texto do marcador | Quem responde |
 |---|---|---|---|---|
-| 1 | onde-atendo.html | Card Porto Alegre, Endereço | [endereço completo a confirmar] (rua, número e CEP do Centro Clínico PUCRS) | Dra. Denise / secretária |
-| 2 | onde-atendo.html | Card Sapucaia do Sul, Endereço | [endereço completo a confirmar] | Dra. Denise / secretária |
-| 3 | onde-atendo.html | Card Porto Alegre, Horário | [dias da semana e horário deste consultório a confirmar] | Dra. Denise |
-| 4 | onde-atendo.html | Card Sapucaia do Sul, Horário | [dias da semana e horário deste consultório a confirmar] | Dra. Denise |
-| 5 | onde-atendo.html | Card Porto Alegre | [link Ver no mapa, depois de confirmar o endereço] | Depende do item 1 |
-| 6 | onde-atendo.html | Card Sapucaia do Sul | [link Ver no mapa, depois de confirmar o endereço] | Depende do item 2 |
-| 7 | onde-atendo.html | Seção Convênios | [lista de convênios com nome a confirmar]. Até lá, só a frase aprovada | Dra. Denise / secretária |
-| 8 | contato.html | Card Telefone | [confirmar se o fixo é do consultório ou de procedimentos] ((51) 3320-3494) | Dra. Denise |
-| 9 | dra-denise.html | Formação, etapa PhD | [instituição e ano] do doutorado | Dra. Denise |
-| 10 | dra-denise.html | Formação, Mini currículo | [universidade da graduação, residências, doutorado (instituição e ano), títulos de especialista e sociedades a confirmar] | Dra. Denise |
-| 11 | dra-denise.html | Legenda da foto de equipe | [autorização de imagem dos colegas pendente] | Dra. Denise, com os 4 colegas da foto |
-| 12 | index.html | Perguntas frequentes, "Preciso de encaminhamento?" | [resposta a confirmar com a Dra. Denise]. Essa pergunta ficou fora do FAQPage (JSON-LD) até ter resposta | Dra. Denise |
-| 13 | procedimentos.html | Angioplastias complexas | [exemplos de casos complexos que a Dra. Denise quer citar] | Dra. Denise |
+| 1 | dra-denise.html | Formação, etapa Cardiologia intervencionista | [instituição a confirmar] | Dra. Denise |
+| 2 | onde-atendo.html | Seção Convênios | [lista de convênios com nome a confirmar]. Até lá, só a frase aprovada | Dra. Denise / secretária |
+| 3 | dra-denise.html | Legenda da foto de equipe | [autorização de imagem dos colegas pendente] | Dra. Denise, com os 4 colegas da foto |
+| 4 | index.html | Perguntas frequentes, "Preciso de encaminhamento?" | [resposta a confirmar com a Dra. Denise]. Essa pergunta ficou fora do FAQPage (JSON-LD) até ter resposta | Dra. Denise |
+
+Resolvidos na v2: endereços, horários e mapas dos 3 consultórios; fixo de cada canal (consultório (51) 3320-5144, procedimentos (51) 3320-3494); instituições da graduação, residências, mestrado e doutorado; exemplos de casos complexos (retirados a pedido da Dra. Denise).
 
 Fora do texto visível:
 
 | # | Onde | Pendência |
 |---|---|---|
 | 14 | Todas as páginas, `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD, sitemap.xml | Domínio do site. Hoje está `https://DOMINIO-A-CONFIRMAR/`. Trocar por busca e substituição em todos os arquivos |
-| 15 | JSON-LD (Physician) | Endereço, geo e telefone ficaram fora de propósito. Entram quando o endereço for confirmado |
+| 15 | JSON-LD (Physician) | Endereços confirmados na v2, mas ainda fora do JSON-LD. Entram na publicação final, junto com o domínio |
 
 ## 2. Textos que dependem do OK da Dra. Denise
 
@@ -44,7 +37,7 @@ Todo texto que explica procedimento, exame, doença ou como ela atende é rascun
 | procedimentos.html | #tavi | "A TAVI é o implante de válvula aórtica por cateter. Ela trata a válvula aórtica doente sem cirurgia aberta." |
 | procedimentos.html | #fop | "É o fechamento, por cateter, de uma pequena comunicação entre os átrios do coração chamada forame oval patente (FOP)." |
 | procedimentos.html | Todos, "Quem indica?" | "A indicação é feita após avaliação médica e exames." |
-| procedimentos.html | Feitos em equipe | "Dois procedimentos que a Dra. Denise realiza junto com a equipe de cardiologia intervencionista." |
+| procedimentos.html | Outros procedimentos | "Tratamentos por cateter para a válvula aórtica e para o forame oval patente." |
 | index.html | Procedimentos em destaque | Frase de abertura ("Exames e tratamentos feitos por dentro das artérias do coração. Cada um é explicado com calma, antes de qualquer decisão.") e a frase de cada card |
 | index.html | Na sala de hemodinâmica | Título "Por dentro das artérias, sem abrir o peito", frase do vídeo e os 2 itens ("O cateter entra pelo braço..."; "A Dra. Denise explica antes o que vai ser feito, o porquê e o que esperar.") |
 | index.html | Perguntas frequentes | Resposta de "O que faz um cardiologista intervencionista?" |
